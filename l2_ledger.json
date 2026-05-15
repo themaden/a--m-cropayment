@@ -1,0 +1,66 @@
+{
+  "l2_rollup_stats": {
+    "total_channels": 5,
+    "total_tx": 10570,
+    "total_volume": 5.623000000000067,
+    "l1_batches_sent": 0,
+    "last_updated": "2026-05-15 21:06:18"
+  },
+  "blocks": [
+    {
+      "block_id": 1,
+      "channel_id": "27935080-023e-45b3-92ee-4faae2933782",
+      "final_balance_a": 7.886999999999988,
+      "final_balance_b": 1.1129999999999876,
+      "total_tx_count": 200,
+      "total_volume": 0.11300000000000003,
+      "settlement_hash": "bdb54e8867597c45b3c33215c6e29baaa8a9fc23fba42cbb5dea72a5814e26c8",
+      "timestamp": 1778868362.2746935,
+      "l1_batch_id": null
+    },
+    {
+      "block_id": 2,
+      "channel_id": "f60c6523-0cd0-43f5-8a9f-d76531735a5e",
+      "final_balance_a": 4.917099999999994,
+      "final_balance_b": 1.5828999999999909,
+      "total_tx_count": 150,
+      "total_volume": 0.08290000000000007,
+      "settlement_hash": "dc14877a4477fea0a0f3d671b717e54fc2ea06a9db1e3181dfd7705bdf00c90c",
+      "timestamp": 1778868367.282063,
+      "l1_batch_id": null
+    },
+    {
+      "block_id": 3,
+      "channel_id": "0c74a364-fa13-4812-a44b-a7e7e4610718",
+      "final_balance_a": 3.944099999999998,
+      "final_balance_b": 1.0558999999999938,
+      "total_tx_count": 100,
+      "total_volume": 0.05590000000000004,
+      "settlement_hash": "5f4a90844b7530427b5e446a507c944f827aeb26ae41364737906ba611cecb69",
+      "timestamp": 1778868367.4864843,
+      "l1_batch_id": null
+    },
+    {
+      "block_id": 4,
+      "channel_id": "87becce5-befa-44eb-8733-48b0d522b530",
+      "final_balance_a": 5.932799999999997,
+      "final_balance_b": 1.5671999999999926,
+      "total_tx_count": 120,
+      "total_volume": 0.06720000000000005,
+      "settlement_hash": "33a3922b89ac0eb0cf5bf859844064df5296b53770a0eab3ae6a739ff90d97fe",
+      "timestamp": 1778868367.692388,
+      "l1_batch_id": null
+    },
+    {
+      "block_id": 5,
+      "channel_id": "15eca999-bdbf-4ea2-8705-b9c99e9f6135",
+      "final_balance_a": 39.695999999997206,
+      "final_balance_b": 7.304000000000397,
+      "total_tx_count": 10000,
+      "total_volume": 5.304000000000067,
+      "settlement_hash": "28894f9891441a7c29e16c5228944b62ae0a33f180ce411954ee0a4bee18c5ff",
+      "timestamp": 1778868378.2729213,
+      "l1_batch_id": null
+    }
+  ]
+}

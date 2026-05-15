@@ -1,0 +1,14 @@
+# AI-Native L3 Mikro-Ödeme Projesi - Bağımlılıklar
+# Bu proje yalnızca Python standart kütüphanelerini kullanır,
+# yani pip install gerekmez! Doğrudan çalıştırabilirsiniz.
+
+# --- Standart Kütüphaneler (zaten yüklü gelir) ---
+# hashlib   → Kriptografik hash fonksiyonları (SHA-256 imzalar için)
+# uuid      → Her ajana ve işleme benzersiz kimlik üretmek için
+# time      → İşlem sürelerini ölçmek için
+# datetime  → Zaman damgası (timestamp) üretmek için
+# dataclasses → Veri modelleri için temiz sınıf yapısı
+# typing    → Tip ipuçları (type hints) için
+# random    → Simülasyon sırasında rastgele senaryo üretmek için
+# json      → Verileri JSON formatına çevirmek (blockchain kaydı)
+# collections → İstatistik takibi için
